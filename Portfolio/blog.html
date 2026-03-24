@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | Misha Parekh</title>
+    <meta
+      name="description"
+      content="Insights on TypeScript, product design, and AI workflows."
+    />
+    
+  </head>
+  <body>
+    <div class="bg-blur" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="index.html" aria-label="Go to home">MP</a>
+        <nav class="nav-links">
+          <a href="index.html#about">About</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#testimonials">Testimonials</a>
+          <a href="blog.html">Blog</a>
+          <a href="case-studies.html">Case Studies</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+        <button id="themeBtn" class="btn ghost" aria-label="Toggle theme">
+          Toggle Theme
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container">
+        <div class="section-header">
+          <h2>Blog</h2>
+          <p>Short reads on building calm, scalable web experiences.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Designing TypeScript APIs that Scale</h3>
+            <p>
+              A practical guide to building maintainable interfaces, typed
+              patterns, and developer-first utilities.
+            </p>
+            <div class="project-meta">
+              <span>TypeScript</span> • <span>Architecture</span> •
+              <span>8 min read</span>
+            </div>
+            <a class="btn ghost" href="#">Read article</a>
+          </article>
+          <article class="card">
+            <h3>From Figma to Production: Design System Handoff</h3>
+            <p>
+              Lessons learned from aligning design tokens, accessibility, and
+              engineering workflows.
+            </p>
+            <div class="project-meta">
+              <span>Design Systems</span> • <span>UX</span> •
+              <span>6 min read</span>
+            </div>
+            <a class="btn ghost" href="#">Read article</a>
+          </article>
+          <article class="card">
+            <h3>AI Ops: Building Human-Friendly Alerting</h3>
+            <p>
+              How we used summarization and routing to make on-call smoother and
+              more actionable.
+            </p>
+            <div class="project-meta">
+              <span>AI</span> • <span>Automation</span> • <span>7 min read</span>
+            </div>
+            <a class="btn ghost" href="#">Read article</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer">
+        <p>© 2026 Misha Parekh. All rights reserved.</p>
+        <div id="footerLinks" class="footer-links"></div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Portfolio | Misha Parekh</title>
+		<meta
+			name="description"
+			content="A modern TypeScript-powered portfolio showcasing projects, skills, and experience."
+		/>
+    
+	</head>
+	<body>
+		<div class="bg-blur" aria-hidden="true"></div>
+		<header class="site-header">
+			<div class="container nav">
+				<a class="logo" href="#top" aria-label="Go to top">MP</a>
+				<nav class="nav-links">
+					<a href="#about">About</a>
+					<a href="#projects">Projects</a>
+					<a href="#experience">Experience</a>
+					<a href="#skills">Skills</a>
+					<a href="#testimonials">Testimonials</a>
+					<a href="blog.html">Blog</a>
+					<a href="case-studies.html">Case Studies</a>
+					<a href="#contact">Contact</a>
+				</nav>
+				<button id="themeBtn" class="btn ghost" aria-label="Toggle theme">
+					Toggle Theme
+				</button>
+			</div>
+		</header>
+
+		<main id="top">
+			<section class="hero container">
+				<div class="hero-text">
+					<p class="eyebrow">TypeScript • Web • AI</p>
+					<h1 id="name">Misha Parekh</h1>
+					<p id="role" class="subtitle">Frontend Engineer & AI Enthusiast</p>
+					<p class="lead" id="headline"></p>
+					<div class="cta-row">
+						<a class="btn" href="#projects">View Projects</a>
+						<button id="copyEmailBtn" class="btn ghost">Copy Email</button>
+					</div>
+					<div class="social" id="socialLinks"></div>
+				</div>
+				<div class="hero-card">
+					<div class="metric">
+						<span class="metric-value" id="yearsExp">0+</span>
+						<span class="metric-label">Years Experience</span>
+					</div>
+					<div class="metric">
+						<span class="metric-value" id="projectsCount">0</span>
+						<span class="metric-label">Projects Delivered</span>
+					</div>
+					<div class="metric">
+						<span class="metric-value" id="clientCount">0</span>
+						<span class="metric-label">Happy Clients</span>
+					</div>
+					<div class="availability">
+						<span class="dot" aria-hidden="true"></span>
+						<span id="availabilityText">Open to opportunities</span>
+					</div>
+				</div>
+			</section>
+
+			<section id="about" class="section container">
+				<div class="section-header">
+					<h2>About</h2>
+					<p id="aboutText"></p>
+				</div>
+				<div class="about-grid">
+					<div class="card" id="aboutHighlights"></div>
+					<div class="card" id="focusAreas"></div>
+				</div>
+			</section>
+
+			<section id="projects" class="section container">
+				<div class="section-header">
+					<h2>Featured Projects</h2>
+					<p>Product-led builds with measurable outcomes and delightful UX.</p>
+				</div>
+				<div id="projectsGrid" class="grid"></div>
+			</section>
+
+			<section id="experience" class="section container">
+				<div class="section-header">
+					<h2>Experience</h2>
+					<p>Recent roles focused on delivering product impact.</p>
+				</div>
+				<div id="timeline" class="timeline"></div>
+			</section>
+
+			<section id="skills" class="section container">
+				<div class="section-header">
+					<h2>Skills & Tools</h2>
+					<p>Technologies I use to craft fast, accessible experiences.</p>
+				</div>
+				<div id="skillsList" class="chips"></div>
+			</section>
+
+			<section id="testimonials" class="section container">
+				<div class="section-header">
+					<h2>Testimonials</h2>
+					<p>Feedback from collaborators and clients.</p>
+				</div>
+				<div id="testimonialsGrid" class="grid"></div>
+			</section>
+
+			<section id="contact" class="section container">
+				<div class="section-header">
+					<h2>Contact</h2>
+					<p>Let’s build something great together.</p>
+				</div>
+				<div class="contact-card">
+					<div>
+						<h3>Let’s talk</h3>
+						<p id="contactText"></p>
+						<div class="contact-actions">
+							<a id="emailLink" class="btn" href="mailto:">Email me</a>
+							<a id="calendarLink" class="btn ghost" href="#" target="_blank" rel="noopener">Book a call</a>
+						</div>
+					</div>
+					<form id="contactForm" class="contact-form">
+						<label>
+							Your name
+							<input name="name" type="text" placeholder="Jane Appleseed" required />
+						</label>
+						<label>
+							Your email
+							<input name="email" type="email" placeholder="you@email.com" required />
+						</label>
+						<label>
+							Project details
+							<textarea name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+						</label>
+						<button class="btn" type="submit">Send Message</button>
+						<p id="formStatus" class="form-status" role="status"></p>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer">
+				<p>© 2026 Misha Parekh. All rights reserved.</p>
+				<div id="footerLinks" class="footer-links"></div>
+			</div>
+		</footer>
+
+		<script type="module" src="/src/main.ts"></script>
+	</body>
+</html>
